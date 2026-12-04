@@ -1,6 +1,6 @@
 # Jackman Wheels E-Commerce Dropship Partner Program: Terms Sheet
 
-**Version:** v3 template · **Date:** 2026-12-04 · **Owner:** Jackman Wheels Sales and Marketing
+**Version:** v4 template · **Date:** 2026-12-04 · **Owner:** Jackman Wheels Sales and Marketing
 
 > **Internal note (delete before sending):** This template has no discount percentages, freight rates or placement margins in it on purpose. Each partner's numbers go in a separate **Partner Pricing Letter**. Returns, damage, shipping area and change/termination terms match Jackman's published policies at jackmanwheels.com as of 2026-12-04. If those policies change, update this template too. The Pricing Letter must state which connection path (A or B, Section 1) the Partner uses.
 
@@ -33,7 +33,7 @@ Jackman Wheels supplies approved e-commerce retailers ("Partners") who list Jack
 - A completed Partner account application and a signed copy of these terms.
 - **Path A:** an active Shopify store in the U.S. with Shopify Payments, connected to Jackman in the Shopify Collective app.
 - **Path B:** a valid payment method on file: credit card or ACH.
-- Agreement to the Jackman MAP Policy (Section 4).
+- Receipt of the Jackman MAP Policy (Section 4).
 
 ## 3. Pricing
 
@@ -45,10 +45,10 @@ Jackman Wheels supplies approved e-commerce retailers ("Partners") who list Jack
 
 ## 4. Minimum Advertised Price (MAP)
 
-- Jackman products must be advertised at or above the current Jackman MAP everywhere the Partner advertises them: product pages, cart, social media, email and marketplaces.
-- **Discount codes:** Partner discount codes may apply to Jackman products only if they are shared privately: one-to-one, in person, or to a closed customer list. Codes that apply to Jackman products may not be posted publicly. That includes social posts, website banners, pop-ups, coupon sites and public email sign-up offers.
-- **Path A:** Shopify Collective lets a retailer turn off price sync and set its own prices. A Partner who does so must still keep every Jackman product at or above MAP. Turning off price sync does not change the Partner's MAP obligations.
-- Jackman's MAP Policy is a one-sided Jackman policy, not a negotiated agreement. Jackman may suspend or end any Partner's account for a MAP violation.
+- The **Jackman MAP Policy**, provided separately, applies to every Jackman reseller, Partners included. It is a one-sided Jackman policy, not part of this agreement, and Partners are not asked to agree to it.
+- In short: Jackman products are advertised at or above MAP everywhere. Discount codes on Jackman products may be shared privately (one-to-one, in person, or with a closed customer list) but not posted publicly. Partners set their own actual selling prices.
+- **Path A:** turning off Shopify Collective price sync does not change how the MAP Policy applies to the Partner's advertised prices.
+- Jackman may suspend or end a Partner's account for advertising below MAP, as the MAP Policy describes.
 
 ## 5. Ordering
 

@@ -3,6 +3,8 @@
 **Jackman Wheels E-Commerce Dropship Partner Program**
 **Date:** December 4, 2026 · **Effective:** on signature · **Confidential:** for Tacoma Beast and Jackman Wheels only
 
+> **Internal note (delete before sending):** confirm during Collective setup whether the $20 per wheel freight is collected through the Collective order or invoiced separately, and update the Freight row to match.
+
 This letter sets out Tacoma Beast's pricing under the Jackman Wheels E-Commerce Dropship Partner Program Terms Sheet. Everything not covered here follows the Terms Sheet.
 
 ---
@@ -11,24 +13,24 @@ This letter sets out Tacoma Beast's pricing under the Jackman Wheels E-Commerce 
 
 | Item | Tacoma Beast rate |
 |---|---|
-| **Partner cost** | **MAP less 25%**, on every Jackman wheel in the product feed |
+| **Connection** | **Path A: Shopify Collective.** Jackman's catalog, stock and pricing sync into your Shopify store, and orders route to us automatically. |
+| **Partner cost** | **MAP less 25%**, on every Jackman wheel, set on your Collective price list |
 | **Freight** | **$20.00 per wheel**, flat, shipped direct to your customer via FedEx Ground |
-| **Payment** | Card or ACH on file, charged when the order ships |
-| **Card processing fee** | Paid by Tacoma Beast on card-paid orders. No fee on ACH. |
-| **Retail price** | List and advertise at MAP. Discount codes on Jackman products must be shared privately (Terms Sheet, Section 4). |
+| **Payment** | Collected by Shopify Collective from your store and paid to Jackman when we fulfill. Keep Collective's automatic payments on and enough balance in Shopify Payments. No card on file needed. |
+| **Retail price** | List and advertise at MAP. If you turn off Collective price sync, advertised Jackman prices must still be at or above MAP. Discount codes on Jackman products must be shared privately (Terms Sheet, Section 4, and the Jackman MAP Policy). |
 
 Freight for Alaska and Hawaii is quoted per order before it ships.
 
 ## 2. Example: one set of four wheels
 
-Illustration only, using a wheel with a $400 MAP. Actual MAP for each SKU is in the product feed.
+Illustration only, using a wheel with a $400 MAP. Actual MAP for each SKU syncs through Collective.
 
 | | Per wheel | Set of 4 |
 |---|---|---|
 | MAP (your listed price) | $400.00 | $1,600.00 |
 | Your cost (MAP less 25%) | $300.00 | $1,200.00 |
 | Freight | $20.00 | $80.00 |
-| **Total billed by Jackman (ACH)** | **$320.00** | **$1,280.00** |
+| **Total paid to Jackman** | **$320.00** | **$1,280.00** |
 | Your gross margin before your shipping charge and any discount code | $80.00 | $320.00 |
 
 Whatever you charge your customer for shipping is yours. If you offer a private discount code, it comes out of your margin.
